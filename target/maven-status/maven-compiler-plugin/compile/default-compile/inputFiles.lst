@@ -1,7 +1,7 @@
-C:\Users\New\IdeaProjects\task-tracker\scheduler\src\main\java\ru\samoylov\scheduler\entity\Task.java
-C:\Users\New\IdeaProjects\task-tracker\scheduler\src\main\java\ru\samoylov\scheduler\entity\User.java
-C:\Users\New\IdeaProjects\task-tracker\scheduler\src\main\java\ru\samoylov\scheduler\repository\TaskRepository.java
-C:\Users\New\IdeaProjects\task-tracker\scheduler\src\main\java\ru\samoylov\scheduler\repository\UserRepository.java
-C:\Users\New\IdeaProjects\task-tracker\scheduler\src\main\java\ru\samoylov\scheduler\SchedulerApplication.java
-C:\Users\New\IdeaProjects\task-tracker\scheduler\src\main\java\ru\samoylov\scheduler\service\EmailTaskProducer.java
-C:\Users\New\IdeaProjects\task-tracker\scheduler\src\main\java\ru\samoylov\scheduler\service\SchedulerService.java
+C:\Users\New\IdeaProjects\task-tracker\task-tracker-scheduler\src\main\java\ru\samoylov\scheduler\entity\Task.java
+C:\Users\New\IdeaProjects\task-tracker\task-tracker-scheduler\src\main\java\ru\samoylov\scheduler\entity\User.java
+C:\Users\New\IdeaProjects\task-tracker\task-tracker-scheduler\src\main\java\ru\samoylov\scheduler\repository\TaskRepository.java
+C:\Users\New\IdeaProjects\task-tracker\task-tracker-scheduler\src\main\java\ru\samoylov\scheduler\repository\UserRepository.java
+C:\Users\New\IdeaProjects\task-tracker\task-tracker-scheduler\src\main\java\ru\samoylov\scheduler\SchedulerApplication.java
+C:\Users\New\IdeaProjects\task-tracker\task-tracker-scheduler\src\main\java\ru\samoylov\scheduler\service\EmailTaskProducer.java
+C:\Users\New\IdeaProjects\task-tracker\task-tracker-scheduler\src\main\java\ru\samoylov\scheduler\service\SchedulerService.java
