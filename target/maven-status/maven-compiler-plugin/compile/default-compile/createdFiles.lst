@@ -1,0 +1,7 @@
+ru\samoylov\scheduler\entity\User.class
+ru\samoylov\scheduler\service\SchedulerService.class
+ru\samoylov\scheduler\repository\UserRepository.class
+ru\samoylov\scheduler\SchedulerApplication.class
+ru\samoylov\scheduler\entity\Task.class
+ru\samoylov\scheduler\service\EmailTaskProducer.class
+ru\samoylov\scheduler\repository\TaskRepository.class
